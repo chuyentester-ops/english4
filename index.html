@@ -1,0 +1,1305 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ViOEdu – Tiếng Anh Lớp 1 · Đề 3</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Baloo+2:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --g:#2d8a47;--gd:#1a5c2a;--gl:#edfaf1;
+  --amb:#f59e0b;--red:#dc2626;--redl:#fee2e2;
+  --blu:#2563eb;--blul:#dbeafe;--teal:#0097a7;
+  --c9:#111827;--c7:#374151;--c5:#6b7280;--c3:#d1d5db;--c1:#f3f4f6;
+  --sh:0 4px 20px rgba(0,0,0,.10);--shs:0 2px 8px rgba(0,0,0,.07);
+  --r:12px;--rs:8px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Nunito',sans-serif;background:#e8f4ec;min-height:100vh;color:var(--c9)}
+.screen{display:none}.screen.active{display:block}
+@keyframes fu{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+
+/* INTRO */
+.ibg{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;background:linear-gradient(150deg,#0b3318,#1a5c2a 50%,#2d8a47)}
+.icard{background:#fff;border-radius:24px;padding:36px 28px;max-width:520px;width:100%;box-shadow:0 24px 80px rgba(0,0,0,.28);text-align:center}
+.ilogo{font-family:'Baloo 2',cursive;font-size:34px;font-weight:800;color:var(--g)}.ilogo span{color:var(--amb)}
+.ibadge{display:inline-block;background:#fff3cd;color:#854d0e;font-size:11px;font-weight:700;padding:4px 14px;border-radius:20px;margin:8px 0 18px;text-transform:uppercase;letter-spacing:.5px}
+.ititle{font-family:'Baloo 2',cursive;font-size:22px;font-weight:700;line-height:1.3;margin-bottom:8px}
+.isub{font-size:14px;color:var(--c5);margin-bottom:18px;line-height:1.6}
+.imeta{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:16px}
+.im{background:var(--c1);border-radius:var(--rs);padding:12px 8px;text-align:center}
+.imv{font-size:22px;font-weight:800;color:var(--g)}.iml{font-size:11px;color:var(--c5);font-weight:600;margin-top:2px}
+.iparts{display:flex;flex-direction:column;gap:5px;margin-bottom:18px;text-align:left;max-height:220px;overflow-y:auto}
+.ipart{display:flex;align-items:center;gap:10px;background:var(--c1);border-radius:var(--rs);padding:7px 12px;font-size:12px}
+.ipart-badge{background:var(--g);color:#fff;font-size:10px;font-weight:800;padding:2px 8px;border-radius:10px;white-space:nowrap}
+.bstart{width:100%;padding:14px;background:var(--g);color:#fff;border:none;border-radius:var(--r);font-family:'Nunito',sans-serif;font-size:16px;font-weight:800;cursor:pointer;transition:.2s}
+.bstart:hover{background:var(--gd);transform:translateY(-1px)}
+
+/* EXAM */
+.epage{min-height:100vh;background:#f0f2f5;display:flex;flex-direction:column}
+.etop{background:#fff;border-bottom:1px solid #e5e7eb;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:10px 20px;position:sticky;top:0;z-index:100;box-shadow:0 1px 6px rgba(0,0,0,.06)}
+.elogo{font-family:'Baloo 2',cursive;font-size:20px;font-weight:800;color:var(--g)}.elogo span{color:var(--amb)}
+.esub{font-size:11px;color:var(--c5);margin-top:1px}
+.etimerbox{display:flex;align-items:center;gap:8px;justify-content:flex-end}
+.etimerlbl{font-size:12px;color:var(--c5);font-weight:600}
+.etimer{font-family:'Baloo 2',cursive;font-size:20px;font-weight:800;color:var(--gd);background:#f0fdf4;border:2px solid #86efac;border-radius:10px;padding:4px 16px;letter-spacing:1px}
+.etimer.warn{color:#92400e;background:#fffbeb;border-color:var(--amb);animation:pulse 1s infinite}
+.etimer.danger{color:#991b1b;background:var(--redl);border-color:var(--red);animation:pulse .5s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.6}}
+.eprogbg{height:5px;background:#e5e7eb}
+.eprogfill{height:100%;background:linear-gradient(90deg,var(--g),#86efac);transition:width .4s}
+.econtent{flex:1;padding:0 16px 48px;max-width:780px;margin:0 auto;width:100%}
+.qbadge{display:inline-block;background:#00838f;color:#fff;font-size:13px;font-weight:700;padding:9px 28px;border-radius:0 0 14px 14px;box-shadow:0 2px 8px rgba(0,0,0,.15);float:right;position:relative;z-index:10}
+.part-label{clear:both;background:#fff;border-left:4px solid var(--g);border-radius:0 var(--rs) var(--rs) 0;padding:9px 16px;margin:14px 0 12px;font-size:13px;font-weight:800;color:var(--gd);box-shadow:var(--shs)}
+.instrcard{background:#fff;border-radius:14px;padding:18px 22px;box-shadow:var(--shs);margin-bottom:14px;animation:fu .2s ease;clear:both;margin-top:8px}
+.instrtext{font-size:16px;font-weight:700;color:var(--c7)}
+.listen-btn{display:inline-flex;align-items:center;gap:6px;background:#e0f7fa;color:#006064;border:2px solid #80deea;border-radius:20px;padding:6px 16px;font-family:'Nunito',sans-serif;font-size:14px;font-weight:700;cursor:pointer;margin-top:12px;transition:.15s}
+.listen-btn:hover{background:#b2ebf2}
+.listen-btn.played{background:#e8f5e9;color:#2e7d32;border-color:#a5d6a7}
+
+/* PIC cards */
+.pgrid2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:20px;animation:fu .25s ease}
+.pgrid3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:20px;animation:fu .25s ease}
+.pgrid4{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:20px;animation:fu .25s ease}
+.vcard{background:#f5f6f8;border:3px solid #dde1e7;border-radius:14px;cursor:pointer;transition:all .15s;user-select:none;position:relative;display:flex;flex-direction:column;overflow:hidden}
+.vcard:hover{border-color:#6ee7b7;background:#f0fdf4;transform:translateY(-2px)}
+.vcard.sel{border-color:var(--teal);background:#e0f7fa;box-shadow:0 4px 16px rgba(0,151,167,.2)}
+.vcard.ok{border-color:#16a34a;background:#dcfce7}
+.vcard.ng{border-color:var(--red);background:var(--redl)}
+.vradio{position:absolute;left:10px;top:50%;transform:translateY(-50%);width:18px;height:18px;border-radius:50%;border:2.5px solid #9ca3af;background:#fff;display:flex;align-items:center;justify-content:center;transition:.15s;flex-shrink:0}
+.vcard.sel .vradio{border-color:var(--teal);background:var(--teal)}
+.vcard.sel .vradio::after,.vcard.ok .vradio::after{content:'';width:7px;height:7px;border-radius:50%;background:#fff;display:block}
+.vcard.ok .vradio{border-color:#16a34a;background:#16a34a}
+.vcard.ng .vradio{border-color:var(--red)}
+.vemoji{font-size:64px;text-align:center;padding:10px 10px 16px;line-height:1}
+.vcard.sm .vemoji{font-size:40px;padding:6px 6px 10px}
+.vcard.sm .vradio{left:6px;width:14px;height:14px}
+.vcard.sm.sel .vradio::after,.vcard.sm.ok .vradio::after{width:5px;height:5px}
+.reveal-word{font-size:12px;font-weight:700;color:var(--c7);padding:8px 8px 0;text-align:center;animation:fu .2s ease}
+
+/* WORD options */
+.wgrid2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:20px;animation:fu .25s ease}
+.wgrid1{display:flex;flex-direction:column;gap:8px;margin-bottom:20px;animation:fu .25s ease}
+.wcard{background:#f5f6f8;border:3px solid #dde1e7;border-radius:14px;cursor:pointer;padding:13px 13px 13px 44px;font-size:15px;font-weight:700;color:var(--c7);transition:all .15s;user-select:none;position:relative;min-height:50px;display:flex;align-items:center}
+.wcard:hover{border-color:#6ee7b7;background:#f0fdf4}
+.wcard.sel{border-color:var(--teal);background:#e0f7fa;color:#006064}
+.wcard.ok{border-color:#16a34a;background:#dcfce7;color:#166534}
+.wcard.ng{border-color:var(--red);background:var(--redl);color:#991b1b}
+.wcard .vradio{left:10px;top:50%;transform:translateY(-50%)}
+
+/* FILL */
+.fill-img{background:#f0fdf4;border:2px solid #86efac;border-radius:16px;padding:18px;text-align:center;font-size:60px;margin-bottom:14px;letter-spacing:6px;animation:fu .2s ease}
+.fill-sentence{font-size:18px;font-weight:700;color:var(--c9);margin-bottom:14px;line-height:1.8}
+.fill-blank{display:inline-block;border-bottom:3px solid var(--teal);min-width:90px;text-align:center;color:var(--teal);padding:0 6px}
+.fill-opts{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}
+.fill-pill{padding:10px 20px;background:#f5f6f8;border:2.5px solid #dde1e7;border-radius:20px;cursor:pointer;font-size:15px;font-weight:700;color:var(--c7);transition:.15s}
+.fill-pill:hover{border-color:#6ee7b7;background:#f0fdf4}
+.fill-pill.sel{border-color:var(--teal);background:#e0f7fa;color:#006064}
+.fill-pill.ok{border-color:#16a34a;background:#dcfce7;color:#166534}
+.fill-pill.ng{border-color:var(--red);background:var(--redl);color:#991b1b}
+
+/* FILL2 */
+.fill2-block{background:#f5f6f8;border:1.5px solid #dde1e7;border-radius:12px;padding:14px;margin-bottom:10px}
+.fill2-sent{font-size:16px;font-weight:700;color:var(--c9);margin-bottom:10px;line-height:1.7}
+.fill2-opts{display:flex;gap:8px;flex-wrap:wrap}
+.passage-box{background:#f0fdf4;border:1.5px solid #86efac;border-radius:12px;padding:14px;margin-bottom:14px;font-size:14px;color:var(--c7);line-height:1.8;font-style:italic}
+.imgs-row{display:flex;gap:10px;margin-bottom:14px}
+.img-card{flex:1;background:#fff;border:2px solid #dde1e7;border-radius:12px;padding:12px;text-align:center;font-size:10px;color:var(--c5);font-weight:700}
+.img-card .img-emoji{font-size:40px;margin-bottom:4px}
+
+/* REORDER */
+.letter-prompt{font-size:14px;color:var(--c5);font-weight:700;margin-bottom:10px}
+.letter-tiles{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.ltile{background:#fff;border:2.5px solid var(--teal);border-radius:10px;padding:8px 14px;font-size:18px;font-weight:800;color:#006064;cursor:pointer;transition:.15s;min-width:40px;text-align:center}
+.ltile:hover{background:#e0f7fa;transform:translateY(-2px)}
+.ltile.used{background:#e5e7eb;border-color:#d1d5db;color:#9ca3af;cursor:not-allowed;transform:none}
+.answer-box{display:flex;gap:8px;flex-wrap:wrap;min-height:52px;border:2.5px dashed #dde1e7;border-radius:12px;padding:8px;margin-bottom:10px;align-items:center}
+.atile{background:#e0f7fa;border:2px solid var(--teal);border-radius:8px;padding:8px 14px;font-size:18px;font-weight:800;color:#006064;cursor:pointer;transition:.15s}
+.atile:hover{background:#b2ebf2}
+.answer-box.ok{border-color:#16a34a;background:#f0fdf4}
+.answer-box.ng{border-color:var(--red);background:#fff5f5}
+.reorder-actions{display:flex;gap:8px}
+.bclear{padding:7px 14px;background:#fff;border:2px solid var(--c3);border-radius:20px;font-family:'Nunito',sans-serif;font-size:13px;font-weight:700;cursor:pointer;color:var(--c5)}
+.reorder-correct-reveal{font-size:16px;font-weight:800;color:#166534;background:#dcfce7;border:2px solid #16a34a;border-radius:12px;padding:10px 16px;margin-bottom:10px;display:none}
+
+/* MISSING LETTER */
+.ml-img{font-size:64px;text-align:center;margin-bottom:14px}
+.ml-word{font-size:36px;font-weight:800;color:var(--c9);text-align:center;margin-bottom:18px;letter-spacing:4px}
+.ml-word .ml-blank{display:inline-block;border-bottom:4px solid var(--teal);min-width:36px;text-align:center;color:var(--teal)}
+
+/* TRUE FALSE */
+.tf-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:20px}
+.tf-btn{padding:18px;border:3px solid #dde1e7;border-radius:14px;cursor:pointer;text-align:center;font-size:18px;font-weight:800;transition:.15s;background:#f5f6f8}
+.tf-btn:hover{transform:translateY(-2px)}
+.tf-true:hover,.tf-true.sel{border-color:#16a34a;background:#dcfce7;color:#166534}
+.tf-false:hover,.tf-false.sel{border-color:var(--red);background:var(--redl);color:#991b1b}
+.tf-btn.ok{border-color:#16a34a;background:#dcfce7;color:#166634}
+.tf-btn.ng{border-color:var(--red);background:var(--redl);color:#991b1b}
+.tf-img{font-size:60px;text-align:center;margin-bottom:14px;background:#f0fdf4;border:2px solid #86efac;border-radius:16px;padding:14px}
+
+/* SPELLING */
+.spelling-wrong{font-size:24px;font-weight:800;color:var(--red);margin-bottom:12px;display:block;background:var(--redl);border-radius:var(--rs);padding:10px 16px;letter-spacing:2px}
+.mword{cursor:pointer;padding:4px 7px;border-radius:6px;transition:.15s;display:inline-block;border:2px solid transparent}
+.mword:hover{background:#fff3cd;border-color:var(--amb)}
+.mword.marked{background:#fff3cd;border-color:var(--amb);color:#92400e;font-weight:800}
+.mword.ok{background:#dcfce7;border-color:#16a34a;color:#166534;font-weight:800}
+.mword.ng{background:var(--redl);border-color:var(--red);color:#991b1b}
+.spelling-input{width:100%;padding:14px 18px;border:3px solid #dde1e7;border-radius:14px;font-family:'Nunito',sans-serif;font-size:20px;font-weight:800;color:var(--c9);background:#f5f6f8;outline:none;transition:.15s;margin-bottom:20px}
+.spelling-input:focus{border-color:var(--teal);background:#e0f7fa}
+.spelling-input.ok{border-color:#16a34a;background:#dcfce7;color:#166534}
+.spelling-input.ng{border-color:var(--red);background:var(--redl);color:#991b1b}
+
+/* SELECT ALL */
+.sa-wrap{display:flex;flex-direction:column;gap:10px;margin-bottom:20px;animation:fu .25s ease}
+.sa-item{background:#f5f6f8;border:3px solid #dde1e7;border-radius:14px;padding:14px 14px 14px 52px;font-size:15px;font-weight:700;color:var(--c7);cursor:pointer;position:relative;transition:.15s;display:flex;align-items:center}
+.sa-item:hover{border-color:#6ee7b7;background:#f0fdf4}
+.sa-checkbox{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:22px;height:22px;border-radius:6px;border:2.5px solid #9ca3af;background:#fff;display:flex;align-items:center;justify-content:center;transition:.15s}
+.sa-item.sel{border-color:var(--teal);background:#e0f7fa;color:#006064}
+.sa-item.sel .sa-checkbox{background:var(--teal);border-color:var(--teal)}
+.sa-item.sel .sa-checkbox::after{content:'✓';color:#fff;font-size:13px;font-weight:800}
+.sa-item.ok{border-color:#16a34a;background:#dcfce7;color:#166534}
+.sa-item.ok .sa-checkbox{background:#16a34a;border-color:#16a34a}
+.sa-item.ok .sa-checkbox::after{content:'✓';color:#fff;font-size:13px;font-weight:800}
+.sa-item.ng{border-color:var(--red);background:var(--redl);color:#991b1b}
+.sa-item.ng .sa-checkbox{background:var(--red);border-color:var(--red)}
+.sa-item.ng .sa-checkbox::after{content:'✗';color:#fff;font-size:13px;font-weight:800}
+.sa-item.missed{border-color:#16a34a;background:#dcfce7;color:#166534;opacity:.7}
+.sa-item.missed .sa-checkbox{border-color:#16a34a}
+.sa-item.missed .sa-checkbox::after{content:'○';color:#16a34a;font-size:11px;font-weight:800}
+
+/* MATCH */
+.match-wrap{display:grid;grid-template-columns:1fr 1fr;gap:10px 28px;margin-bottom:20px;animation:fu .25s ease}
+.match-col{display:flex;flex-direction:column;gap:10px}
+.match-col-label{font-size:11px;font-weight:800;color:var(--c5);text-transform:uppercase;letter-spacing:.5px;margin-bottom:2px;text-align:center}
+.match-item{border:3px solid #dde1e7;border-radius:14px;padding:12px 14px;cursor:pointer;text-align:center;font-size:16px;font-weight:700;color:var(--c7);background:#f5f6f8;transition:.15s;position:relative}
+.match-item:hover{border-color:#6ee7b7;background:#f0fdf4}
+.match-item.active{border-color:var(--amb);background:#fffbeb;color:#92400e;box-shadow:0 0 0 3px #fde68a}
+.match-item.conn-0{border-color:var(--teal);background:#e0f7fa;color:#006064}
+.match-item.conn-1{border-color:#7c3aed;background:#ede9fe;color:#4c1d95}
+.match-item.conn-2{border-color:#d97706;background:#fef3c7;color:#78350f}
+.match-item.conn-3{border-color:#be185d;background:#fce7f3;color:#831843}
+.match-item.ok{border-color:#16a34a;background:#dcfce7;color:#166534}
+.match-item.ng{border-color:var(--red);background:var(--redl);color:#991b1b}
+.match-badge{position:absolute;top:-8px;right:-8px;width:20px;height:20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:800;color:#fff}
+.match-badge.conn-0{background:var(--teal)}
+.match-badge.conn-1{background:#7c3aed}
+.match-badge.conn-2{background:#d97706}
+.match-badge.conn-3{background:#be185d}
+.match-note{font-size:12px;color:var(--c5);font-weight:600;margin-bottom:10px}
+
+/* FEEDBACK */
+.fb{border-radius:var(--rs);padding:13px 16px;font-size:14px;font-weight:600;margin-bottom:20px;line-height:1.6;display:none}
+.fb.show{display:block;animation:fu .2s ease}
+.fb.ok{background:#dcfce7;border-left:4px solid #16a34a;color:#166534}
+.fb.ng{background:var(--redl);border-left:4px solid var(--red);color:#991b1b}
+
+/* EXAM BUTTONS */
+.ebar{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;padding-top:4px}
+.btraloi{padding:13px 44px;background:var(--g);color:#fff;border:none;border-radius:30px;font-family:'Nunito',sans-serif;font-size:16px;font-weight:800;cursor:pointer;transition:.2s;display:flex;align-items:center;gap:8px;box-shadow:0 4px 16px rgba(45,138,71,.35)}
+.btraloi:hover{background:var(--gd);transform:translateY(-1px)}
+.bnextq{padding:13px 32px;background:var(--teal);color:#fff;border:none;border-radius:30px;font-family:'Nunito',sans-serif;font-size:15px;font-weight:800;cursor:pointer;transition:.2s;display:none}
+.bnextq:hover{background:#00838f;transform:translateY(-1px)}
+
+/* RESULT */
+.rpage{min-height:100vh;background:#f0f2f5;padding:24px 16px}
+.rinner{max-width:700px;margin:0 auto}
+.rhero{background:linear-gradient(135deg,var(--gd),var(--g));border-radius:20px;padding:28px;text-align:center;color:#fff;margin-bottom:14px;box-shadow:var(--sh)}
+.rhlbl{font-size:12px;opacity:.8;font-weight:600;margin-bottom:6px}
+.sring{width:110px;height:110px;border-radius:50%;border:4px solid rgba(255,255,255,.4);margin:10px auto;display:flex;align-items:center;justify-content:center;flex-direction:column}
+.srbig{font-family:'Baloo 2',cursive;font-size:34px;font-weight:800;line-height:1}
+.srmax{font-size:13px;opacity:.7}
+.rhtime{font-size:12px;opacity:.75;margin-top:6px}
+.rkpi{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px}
+.rk{background:#fff;border-radius:var(--r);padding:14px;text-align:center;box-shadow:var(--shs)}
+.rkv{font-family:'Baloo 2',cursive;font-size:26px;font-weight:800}.rkl{font-size:11px;color:var(--c5);font-weight:600;margin-top:2px}
+.rsec{background:#fff;border-radius:18px;padding:18px;box-shadow:var(--shs);margin-bottom:12px}
+.rstitle{font-size:14px;font-weight:800;margin-bottom:12px}
+.darow{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.dalbl{font-size:11px;font-weight:700;width:130px;flex-shrink:0;color:var(--c7)}
+.dawrap{flex:1;height:8px;background:var(--c1);border-radius:4px;overflow:hidden}
+.dabar{height:100%;border-radius:4px;transition:width .8s cubic-bezier(.4,0,.2,1);width:0}
+.dascore{font-size:11px;font-weight:800;width:36px;text-align:right}
+.sugbox{background:var(--blul);border-left:4px solid var(--blu);border-radius:var(--rs);padding:12px 14px;font-size:13px;color:#1e40af;font-weight:600;line-height:1.6}
+.ract{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:20px}
+.brevw{padding:14px;border:none;border-radius:var(--r);background:var(--red);color:#fff;font-family:'Nunito',sans-serif;font-size:15px;font-weight:800;cursor:pointer;transition:.15s}
+.brevw:hover{background:#b91c1c;transform:translateY(-1px)}
+.bnew{padding:14px;border:none;border-radius:var(--r);background:var(--g);color:#fff;font-family:'Nunito',sans-serif;font-size:15px;font-weight:800;cursor:pointer;transition:.15s}
+.bnew:hover{background:var(--gd);transform:translateY(-1px)}
+
+/* REVIEW */
+.rvpage{min-height:100vh;background:#f0f2f5}
+.rvtop{background:var(--red);color:#fff;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.rvpbg{height:4px;background:rgba(255,255,255,.2)}
+.rvpfill{height:100%;background:#fca5a5;transition:width .4s}
+.rvbody{padding:20px 16px 40px;max-width:780px;margin:0 auto}
+.rvinfobar{background:#fee2e2;border-radius:var(--r);padding:12px 16px;display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.rvil{font-size:14px;font-weight:700;color:#991b1b}.rvir{font-size:12px;color:#b91c1c;font-weight:600}
+.prevbox{background:#fff7ed;border-left:4px solid var(--amb);border-radius:var(--rs);padding:10px 14px;font-size:13px;color:#92400e;font-weight:600;margin-bottom:14px}
+.rdots{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:16px}
+.rd{width:30px;height:30px;border-radius:6px;border:2px solid #fca5a5;background:var(--redl);color:#991b1b;font-size:10px;font-weight:800;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:.15s}
+.rd.fixed{background:#dcfce7;border-color:#86efac;color:#166534}
+.rd.stillw{background:var(--redl);border-color:var(--red);color:var(--red)}
+.rd.cur{background:var(--red);border-color:var(--red);color:#fff;transform:scale(1.1)}
+.rvacts{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.bhintr{padding:10px 14px;border:2px solid var(--amb);border-radius:30px;background:#fff;color:#92400e;font-family:'Nunito',sans-serif;font-size:13px;font-weight:800;cursor:pointer}
+.bchkr{flex:1;padding:10px;border:none;border-radius:30px;background:var(--red);color:#fff;font-family:'Nunito',sans-serif;font-size:13px;font-weight:800;cursor:pointer}
+.bnxtr{flex:1;padding:10px;border:none;border-radius:30px;background:var(--g);color:#fff;font-family:'Nunito',sans-serif;font-size:13px;font-weight:800;cursor:pointer}
+.bfinr{padding:10px 14px;border:2px solid var(--c3);border-radius:30px;background:#fff;color:var(--c7);font-family:'Nunito',sans-serif;font-size:12px;font-weight:700;cursor:pointer}
+
+/* FINAL */
+.fpage{min-height:100vh;background:#f0f2f5;display:flex;align-items:center;justify-content:center;padding:24px}
+.fcard{background:#fff;border-radius:24px;padding:32px 24px;max-width:460px;width:100%;text-align:center;box-shadow:var(--sh)}
+.ficon{font-size:52px;margin-bottom:12px}
+.ftitle{font-family:'Baloo 2',cursive;font-size:22px;font-weight:800;color:var(--gd);margin-bottom:8px}
+.fsub{font-size:14px;color:var(--c5);margin-bottom:20px;line-height:1.6}
+.comprow{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}
+.crb{background:#fff7ed;border:1.5px solid #fed7aa;border-radius:var(--r);padding:12px}
+.cra{background:#dcfce7;border:1.5px solid #86efac;border-radius:var(--r);padding:12px}
+.crlbl{font-size:11px;font-weight:700;color:var(--c5);margin-bottom:5px}
+.crs{font-family:'Baloo 2',cursive;font-size:26px;font-weight:800}
+.crb .crs{color:#c2410c}.cra .crs{color:#16a34a}
+.swlist{margin-bottom:16px}
+.swtitle{font-size:13px;font-weight:700;color:#991b1b;margin-bottom:8px;text-align:left}
+.switem{font-size:12px;color:var(--c7);padding:7px 12px;background:var(--redl);border-radius:8px;margin-bottom:5px;line-height:1.5;text-align:left}
+.fbtns{display:flex;flex-direction:column;gap:8px}
+.mcancel2{padding:10px;border:2px solid var(--c3);border-radius:var(--rs);background:#fff;color:var(--c7);font-family:'Nunito',sans-serif;font-size:14px;font-weight:700;cursor:pointer}
+</style>
+</head>
+<body>
+
+<!-- INTRO -->
+<div id="si" class="screen active">
+  <div class="ibg">
+    <div class="icard">
+      <div class="ilogo">Vio<span>Edu</span></div>
+      <div class="ibadge">Đề 3 · Tiếng Anh Lớp 1</div>
+      <div class="ititle">ĐỀ KIỂM TRA TIẾNG ANH LỚP 1 · ĐỀ 3</div>
+      <div class="isub">30 câu · 7 dạng bài · Có âm thanh</div>
+      <div class="imeta">
+        <div class="im"><div class="imv">30</div><div class="iml">Câu hỏi</div></div>
+        <div class="im"><div class="imv">25'</div><div class="iml">Thời gian</div></div>
+        <div class="im"><div class="imv">29k</div><div class="iml">Trọn gói</div></div>
+      </div>
+      <button class="bstart" onclick="startExam()">Bắt đầu thi ngay →</button>
+    </div>
+  </div>
+</div>
+
+<!-- EXAM -->
+<div id="se" class="screen">
+  <div class="epage">
+    <div class="etop">
+      <div class="elogo">Vio<span>Edu</span></div>
+      <div style="text-align:center">
+        <div style="font-size:14px;font-weight:700;color:var(--c7)">ViOEdu Tiếng Anh Lớp 1</div>
+        <div class="esub">Đề 2</div>
+      </div>
+      <div class="etimerbox">
+        <div class="etimerlbl">Thời gian:</div>
+        <div class="etimer" id="timer">25:00</div>
+      </div>
+    </div>
+    <div class="eprogbg"><div class="eprogfill" id="eprog" style="width:0%"></div></div>
+    <div class="econtent">
+      <div class="qbadge" id="qbadge">Câu hỏi: 1/30</div>
+      <div id="instrcard" class="instrcard"><span class="instrtext" id="instrtext"></span></div>
+      <div id="optsarea"></div>
+      <div class="fb" id="fb"></div>
+      <div class="ebar">
+        <button class="btraloi" id="btraloi" onclick="doTraLoi()">
+          <svg width="18" height="18" viewBox="0 0 20 20" fill="none"><polyline points="3,10 8,15 17,5" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Trả lời
+        </button>
+        <button class="bnextq" id="bnextq" onclick="nextQ()">Câu tiếp →</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- RESULT -->
+<div id="sr" class="screen">
+  <div class="rpage"><div class="rinner">
+    <div class="rhero">
+      <div class="rhlbl">ViOEdu Tiếng Anh · Lớp 1 · Đề 2</div>
+      <div class="sring"><div class="srbig" id="rscore">0</div><div class="srmax">/100</div></div>
+      <div class="rhtime" id="rtime"></div>
+    </div>
+    <div class="rkpi">
+      <div class="rk"><div class="rkv" id="rcorr" style="color:#16a34a">0</div><div class="rkl">Câu đúng</div></div>
+      <div class="rk"><div class="rkv" id="rwrong" style="color:var(--red)">0</div><div class="rkl">Câu sai</div></div>
+      <div class="rk"><div class="rkv" id="rrank" style="color:var(--blu)">—</div><div class="rkl">Xếp hạng</div></div>
+    </div>
+    <div class="rsec"><div class="rstitle">Kết quả theo dạng bài</div><div id="part-bars"></div></div>
+    <div class="rsec"><div class="rstitle">Gợi ý</div><div class="sugbox" id="sugbox"></div></div>
+    <div class="ract">
+      <button class="brevw" id="bdorev" onclick="startReview()">Ôn lại câu sai →</button>
+      <button class="bnew" onclick="restartExam()">Làm lại từ đầu</button>
+    </div>
+  </div></div>
+</div>
+
+<!-- REVIEW -->
+<div id="sv" class="screen">
+  <div class="rvpage">
+    <div class="rvtop">
+      <div style="font-family:'Baloo 2',cursive;font-size:17px;font-weight:800">Ôn lại câu sai</div>
+      <div style="font-size:13px;opacity:.85;font-weight:600" id="rvctr">1 / ?</div>
+    </div>
+    <div class="rvpbg"><div class="rvpfill" id="rvprog" style="width:0%"></div></div>
+    <div class="rvbody">
+      <div class="rvinfobar">
+        <div class="rvil" id="rvil">Đã sửa 0 / ? câu</div>
+        <div class="rvir" id="rvir">Còn ? câu</div>
+      </div>
+      <div class="prevbox">⚠️ <span id="prevtxt"></span></div>
+      <div class="rdots" id="rdots"></div>
+      <div id="rvinstr" class="instrcard" style="margin-top:0"><span class="instrtext" id="rvinstrtxt"></span></div>
+      <div id="rvoptsarea"></div>
+      <div class="fb" id="rvfb"></div>
+      <div class="rvacts">
+        <button class="bhintr" onclick="showHint()">💡 Gợi ý</button>
+        <button class="bchkr" onclick="checkReview()">Kiểm tra</button>
+        <button class="bnxtr" onclick="nextReview()">Câu tiếp →</button>
+        <button class="bfinr" onclick="finishReview()">Kết thúc</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FINAL -->
+<div id="sf" class="screen">
+  <div class="fpage"><div class="fcard" id="fcard"></div></div>
+</div>
+
+<script>
+// ═══════════════════════════════════════════════════════════
+// 30 CÂU HỎI — ĐỀ KIỂM TRA TIẾNG ANH LỚP 1 · ĐỀ 3
+// tp: listen4 | sound4 | pic | tf | fill | fill2
+//     reorder | reorder_words | spelling
+//     missing_letter | select_all | match
+// listen: optional field → shows listen button
+// ═══════════════════════════════════════════════════════════
+const QS=[
+// ─ 1. Listen: nose ──────────────────────────────────────
+{id:1,part:'Nghe và Chọn đáp án đúng',tp:'listen4',listen:'nose',
+ q:'Listen and choose the word you hear.',
+ o:['nose','rose','note','nice'],c:0,
+ ex:'"<b>Nose</b>" = cái mũi 👃.'},
+
+// ─ 2. Phonics: same sound as nose ───────────────────────
+{id:2,part:'Âm học',tp:'listen4',
+ q:'Which word starts with the same sound as "nose"?',
+ o:['tiger','net','top','monkey'],c:1,
+ ex:'"<b>Net</b>" bắt đầu bằng /n/ giống "nose". Tiger=/t/, Top=/t/, Monkey=/m/.'},
+
+// ─ 3. Grammar: She ___ having noodles ───────────────────
+{id:3,part:'Ngữ pháp',tp:'fill',
+ instr:'Select the correct word in the blank.',q:'She ________ having noodles.',
+ o:['is','are','am','be'],c:0,
+ ex:'"She <b>is</b> having noodles." – Dùng "is" với She/He/It.'},
+
+// ─ 4. Phonics: starts with /t/ ──────────────────────────
+{id:4,part:'Âm học',tp:'listen4',
+ q:'Which word starts with /t/?',
+ o:['monkey','tiger','nose','nut'],c:1,
+ ex:'"<b>Tiger</b>" bắt đầu bằng âm /t/. Monkey=/m/, Nose=/n/, Nut=/n/.'},
+
+// ─ 5. Listen: nut ────────────────────────────────────────
+{id:5,part:'Nghe và Chọn đáp án đúng',tp:'listen4',listen:'nut',
+ q:'Listen and choose the word you hear.',
+ o:['net','nut','not','night'],c:1,
+ ex:'"<b>Nut</b>" = hạt (hạt điều, hạt dẻ...).'},
+
+// ─ 6. Vocab: long yellow fruit ──────────────────────────
+{id:6,part:'Từ vựng',tp:'listen4',
+ q:'It is a long yellow fruit. Monkeys like it. 🐒',
+ o:['noodles','banana','tiger','pencil'],c:1,
+ ex:'"<b>Banana</b>" = quả chuối 🍌 – dài, vàng, khỉ thích ăn.'},
+
+// ─ 7. Grammar: He ___ a tiger ───────────────────────────
+{id:7,part:'Ngữ pháp',tp:'fill',
+ instr:'Select the correct word in the blank.',q:'He ________ a tiger.',
+ o:['have','has','is','are'],c:1,
+ ex:'"He <b>has</b> a tiger." – He/She/It + <b>has</b> (sở hữu). "He is a tiger" có nghĩa khác: cậu ấy LÀ con hổ!'},
+
+// ─ 8. Listen: turtle ────────────────────────────────────
+{id:8,part:'Nghe và Chọn đáp án đúng',tp:'listen4',listen:'turtle',
+ q:'Listen and choose the word you hear.',
+ o:['tiger','turtle','monkey','dog'],c:1,
+ ex:'"<b>Turtle</b>" = con rùa 🐢.'},
+
+// ─ 9. Phonics: different beginning sound ────────────────
+{id:9,part:'Âm học',tp:'listen4',
+ q:'Which word has a DIFFERENT beginning sound?',
+ o:['nut','net','tiger','nose'],c:2,
+ ex:'"<b>Tiger</b>" bắt đầu bằng /t/. Nut, Net, Nose đều bắt đầu bằng /n/.'},
+
+// ─ 10. Grammar: This ___ a pen ──────────────────────────
+{id:10,part:'Ngữ pháp',tp:'fill',
+ instr:'Select the correct word in the blank.',q:'This ________ a pen.',
+ o:['is','are','am','be'],c:0,
+ ex:'"This <b>is</b> a pen." – This (số ít) → is.'},
+
+// ─ 11. Select all school objects ────────────────────────
+{id:11,part:'Từ vựng',tp:'select_all',
+ q:'Select <b>ALL</b> school objects:',
+ o:['pen','ruler','book','tiger'],c:[0,1,2],
+ ex:'Đồ dùng học tập: <b>pen</b> (bút), <b>ruler</b> (thước), <b>book</b> (sách). Tiger là động vật.'},
+
+// ─ 12. Listen: pen ──────────────────────────────────────
+{id:12,part:'Nghe và Chọn đáp án đúng',tp:'listen4',listen:'pen',
+ q:'Listen and choose the word you hear.',
+ o:['pencil','pen','ruler','book'],c:1,
+ ex:'"<b>Pen</b>" = bút mực 🖊️.'},
+
+// ─ 13. Grammar: These ___ books ─────────────────────────
+{id:13,part:'Ngữ pháp',tp:'fill',
+ instr:'Select the correct word in the blank.',q:'These ________ books.',
+ o:['is','are','am','be'],c:1,
+ ex:'"These <b>are</b> books." – These (số nhiều) → are.'},
+
+// ─ 14. Vocab: NOT food ──────────────────────────────────
+{id:14,part:'Từ vựng',tp:'listen4',
+ q:'Which word is NOT food?',
+ o:['banana','noodles','nuts','tiger'],c:3,
+ ex:'"<b>Tiger</b>" là động vật, không phải thức ăn. Banana=chuối, Noodles=mì, Nuts=hạt.'},
+
+// ─ 15. Phonics: same ending as cat ──────────────────────
+{id:15,part:'Âm học',tp:'listen4',
+ q:'Which word has the same ENDING sound as "cat"?',
+ o:['dog','bat','pen','top'],c:1,
+ ex:'"<b>Bat</b>" kết thúc bằng /t/ giống "cat". Dog=/g/, Pen=/n/, Top=/p/.'},
+
+// ─ 16. Grammar: I ___ a banana ──────────────────────────
+{id:16,part:'Ngữ pháp',tp:'fill',
+ instr:'Select the correct word in the blank.',q:'I ________ a banana.',
+ o:['have','has','is','are'],c:0,
+ ex:'"I <b>have</b> a banana." – I/We/You/They dùng "have".'},
+
+// ─ 17. Vocab: big animal in jungle ──────────────────────
+{id:17,part:'Từ vựng',tp:'listen4',
+ q:'Which animal is big and lives in the jungle? 🌿',
+ o:['turtle','tiger','pen','banana'],c:1,
+ ex:'"<b>Tiger</b>" = con hổ 🐅 – to lớn, sống trong rừng rậm.'},
+
+// ─ 18. Grammar: Choose correct sentence ─────────────────
+{id:18,part:'Ngữ pháp',tp:'listen4',
+ q:'Choose the CORRECT sentence:',
+ o:['He have a tiger','He has a tiger','He having a tiger','He is has a tiger'],c:1,
+ ex:'"<b>He has a tiger.</b>" – He/She/It dùng "has", không phải "have".'},
+
+// ─ 19. Grammar: have / has double ───────────────────────
+{id:19,part:'Ngữ pháp',tp:'listen4',
+ q:'I ________ a banana and she ________ noodles.',
+ o:['have / has','has / have','have / have','has / has'],c:0,
+ ex:'"I <b>have</b> a banana and she <b>has</b> noodles." – I→have, She→has.'},
+
+// ─ 20. Select all animals ────────────────────────────────
+{id:20,part:'Từ vựng',tp:'select_all',
+ q:'Select <b>ALL</b> animals:',
+ o:['tiger','turtle','monkey','rice'],c:[0,1,2],
+ ex:'Động vật: <b>tiger</b> 🐅, <b>turtle</b> 🐢, <b>monkey</b> 🐒. Rice = cơm (thức ăn).'},
+
+// ─ 21. Vocab: you use this to write ─────────────────────
+{id:21,part:'Từ vựng',tp:'listen4',
+ q:'You use this to write. 🖊️',
+ o:['banana','tiger','pen','noodles'],c:2,
+ ex:'"<b>Pen</b>" = bút 🖊️ – dùng để viết bài.'},
+
+// ─ 22. Reorder: I can see a tiger ───────────────────────
+{id:22,part:'Sắp xếp từ thành câu',tp:'reorder_words',
+ q:'Reorder the words to make a correct sentence.',
+ words:['I','can','see','a','tiger'],c:'I can see a tiger',
+ ex:'Câu đúng: "<b>I can see a tiger.</b>" = Tôi có thể nhìn thấy một con hổ.'},
+
+// ─ 23. Grammar: She ___ a mother ────────────────────────
+{id:23,part:'Ngữ pháp',tp:'fill',
+ instr:'Select the correct word in the blank.',q:'She ________ a mother.',
+ o:['have','has','is','are'],c:2,
+ ex:'"She <b>is</b> a mother." – Dùng "is" vì mô tả danh tính (không phải sở hữu).'},
+
+// ─ 24. Select all correct sentences ─────────────────────
+{id:24,part:'Ngữ pháp',tp:'select_all',
+ q:'Select <b>ALL</b> sentences that are <b style="color:#16a34a">CORRECT</b>:',
+ o:['I have a dog','She has a cat','He have a tiger','They is happy'],c:[0,1],
+ ex:'Đúng: A và B. C sai (have→<b>has</b>), D sai (is→<b>are</b>).'},
+
+// ─ 25. Grammar: This is a book ──────────────────────────
+{id:25,part:'Ngữ pháp',tp:'listen4',
+ q:'Which sentence is correct?',
+ o:['These is a book','This are a book','This is a book','These are a book'],c:2,
+ ex:'"<b>This is a book.</b>" – This (số ít) → is. These (số nhiều) → are.'},
+
+// ─ 26. Reorder: This is a book ──────────────────────────
+{id:26,part:'Sắp xếp từ thành câu',tp:'reorder_words',
+ q:'Reorder the words to make a correct sentence.',
+ words:['This','is','a','book'],c:'This is a book',
+ ex:'Câu đúng: "<b>This is a book.</b>" = Đây là một quyển sách.'},
+
+// ─ 27. Vocab: which group only food ─────────────────────
+{id:27,part:'Từ vựng',tp:'listen4',
+ q:'Which group has ONLY food?',
+ o:['banana – noodles – nuts','tiger – turtle – pen','pen – pencil – tiger','rice – dog – milk'],c:0,
+ ex:'"<b>banana – noodles – nuts</b>" – tất cả đều là thức ăn.'},
+
+// ─ 28. Select all incorrect sentences ───────────────────
+{id:28,part:'Ngữ pháp',tp:'select_all',
+ q:'Select <b>ALL</b> sentences that are <b style="color:var(--red)">INCORRECT</b>:',
+ o:['This is a pen','These is books','I has a dog','I have a dog'],c:[1,2],
+ ex:'B sai: "These <b>are</b> books." C sai: "I <b>have</b> a dog."'},
+
+// ─ 29. Grammar: They ___ happy ──────────────────────────
+{id:29,part:'Ngữ pháp',tp:'fill',
+ instr:'Select the correct word in the blank.',q:'They ________ happy.',
+ o:['is','are','am','be'],c:1,
+ ex:'"They <b>are</b> happy." – They dùng "are".'},
+
+// ─ 30. Grammar: She has noodles ─────────────────────────
+{id:30,part:'Ngữ pháp',tp:'listen4',
+ q:'Which is correct?',
+ o:['She have noodles','She has noodles','She is have noodles','She are noodles'],c:1,
+ ex:'"<b>She has noodles.</b>" – She/He/It dùng "has".'},
+];
+
+// ═══════════════════════════════════════════════════════════
+// STATE
+// ═══════════════════════════════════════════════════════════
+let curQ=0,answers=new Array(30).fill(null),checked=new Array(30).fill(false);
+let tsec=25*60,tiv=null,t0=null;
+let wrongIds=[],ri=0,rAns={},rChk={},rFixed={};
+let reorderSt={},matchSt={};  // per-question state
+
+// ═══════════════════════════════════════════════════════════
+// HELPERS
+// ═══════════════════════════════════════════════════════════
+function show(id){document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));document.getElementById(id).classList.add('active');}
+function qkey(pfx){return pfx==='opt'?curQ:(wrongIds[ri]!==undefined?wrongIds[ri]:curQ);}
+function getAns(pfx){const k=qkey(pfx);return pfx==='opt'?answers[k]:(rAns[k]!==undefined?rAns[k]:null);}
+function setAns(pfx,val){const k=qkey(pfx);if(pfx==='opt')answers[k]=val;else rAns[k]=val;}
+const CONN_COLORS=['conn-0','conn-1','conn-2','conn-3'];
+
+// ═══════════════════════════════════════════════════════════
+// LISTEN
+// ═══════════════════════════════════════════════════════════
+function buildListenHtml(word,pfx){
+  const safe=word.replace(/'/g,"\\'");
+  return `<button class="listen-btn" id="${pfx}lbtn" onclick="playListen('${safe}','${pfx}')">🔊 Nghe</button>`;
+}
+function playListen(word,pfx){
+  const btn=document.getElementById(pfx+'lbtn');
+  if(btn){btn.classList.add('played');btn.innerHTML='🔊 Nghe lại';}
+  if('speechSynthesis' in window){
+    speechSynthesis.cancel();
+    const u=new SpeechSynthesisUtterance(word);
+    u.lang='en-US';u.rate=0.85;speechSynthesis.speak(u);
+  }
+}
+
+// ═══════════════════════════════════════════════════════════
+// BUILD OPTIONS
+// ═══════════════════════════════════════════════════════════
+function buildOpts(q,pfx){
+  const tp=q.tp,sel=getAns(pfx);
+  const k=qkey(pfx);
+  const ms=matchSt[k]||(matchSt[k]={active:null,conn:{}});
+  const rs=reorderSt[k]||(reorderSt[k]={chosen:[],usedT:[]});
+
+  if(tp==='listen4'||tp==='sound4'){
+    return `<div class="wgrid2">`+q.o.map((o,i)=>
+      `<div class="wcard${sel===i?' sel':''}" onclick="selQ(${i},'${pfx}')" id="${pfx}${i}">
+        <div class="vradio" style="left:10px;top:50%;transform:translateY(-50%)"></div>
+        ${String.fromCharCode(65+i)}. ${o}
+      </div>`).join('')+'</div>';
+  }
+
+  if(tp==='pic'){
+    const n=q.o.length;
+    const gcls=n<=2?'pgrid2':n===3?'pgrid3':'pgrid4';
+    const sm=n>=4?' sm':'';
+    return `<div class="${gcls}">`+q.o.map((o,i)=>
+      `<div class="vcard${sm}${sel===i?' sel':''}" onclick="selQ(${i},'${pfx}')" id="${pfx}${i}">
+        <div class="vradio"></div>
+        <div class="vemoji">${o.e}</div>
+      </div>`).join('')+'</div>';
+  }
+
+  if(tp==='tf'){
+    const sv=sel;
+    let imgH='';
+    if(q.img) imgH=`<div class="tf-img">${q.img}</div>`;
+    return `${imgH}<div class="tf-grid">
+      <div class="tf-btn tf-true${sv==='True'?' sel':''}" onclick="selQ('True','${pfx}')" id="${pfx}tf-T">✅ True</div>
+      <div class="tf-btn tf-false${sv==='False'?' sel':''}" onclick="selQ('False','${pfx}')" id="${pfx}tf-F">❌ False</div>
+    </div>`;
+  }
+
+  if(tp==='fill'){
+    const ca=sel;
+    const blank=ca!==null&&ca!==undefined?q.o[ca]:'________';
+    let imgH=q.img?`<div class="fill-img">${q.img}</div>`:'';
+    return `${imgH}
+      <div class="fill-sentence">${q.q.replace('________',`<span class="fill-blank">${blank}</span>`)}</div>
+      <div class="fill-opts">${q.o.map((o,i)=>
+        `<div class="fill-pill${ca===i?' sel':''}" onclick="selQ(${i},'${pfx}')" id="${pfx}${i}">${o}</div>`
+      ).join('')}</div>`;
+  }
+
+  if(tp==='fill2'){
+    const ca=Array.isArray(sel)?sel:[null,null];
+    let topH='';
+    if(q.passage) topH=`<div class="passage-box">📖 ${q.passage}</div>`;
+    if(q.imgs){
+      topH+=`<div class="imgs-row">${q.imgs.map(im=>
+        `<div class="img-card"><div class="img-emoji">${im.e}</div>${im.l}</div>`).join('')}</div>`;
+    }
+    return topH+q.sentences.map((s,slot)=>{
+      const sv=ca[slot];
+      const blank=sv!==null&&sv!==undefined?q.o[slot][sv]:'________';
+      return `<div class="fill2-block">
+        <div class="fill2-sent">${s.replace('________',`<span class="fill-blank">${blank}</span>`)}</div>
+        <div class="fill2-opts">${q.o[slot].map((o,i)=>
+          `<div class="fill-pill${sv===i?' sel':''}" onclick="selF2(${slot},${i},'${pfx}')" id="${pfx}s${slot}i${i}">${o}</div>`
+        ).join('')}</div>
+      </div>`;
+    }).join('');
+  }
+
+  if(tp==='reorder'||tp==='reorder_words'){
+    const items=tp==='reorder'?q.scrambled.split(' '):q.words;
+    const imgH=q.img?`<div class="fill-img">${q.img}</div>`:'';
+    return `<div>
+      ${imgH}
+      <div class="letter-prompt">${tp==='reorder'?'Sắp xếp chữ cái:':'Sắp xếp các từ:'}</div>
+      <div class="answer-box" id="${pfx}ansbox">
+        ${rs.chosen.map((l,i)=>`<div class="atile" onclick="rmLetter(${i},'${pfx}')">${l}</div>`).join('')}
+        ${rs.chosen.length===0?'<span style="color:var(--c3);font-size:13px">Click để ghép...</span>':''}
+      </div>
+      <div class="reorder-correct-reveal" id="${pfx}rev-correct"></div>
+      <div class="letter-tiles">${items.map((l,i)=>
+        `<div class="ltile${rs.usedT.includes(i)?' used':''}" onclick="addLetter('${l}',${i},'${pfx}')" id="${pfx}t${i}">${l.toUpperCase()}</div>`
+      ).join('')}</div>
+      <div class="reorder-actions"><button class="bclear" onclick="clearLetters('${pfx}')">Xóa tất cả</button></div>
+    </div>`;
+  }
+
+  if(tp==='mistake'){
+    const selMk=pfx==='opt'?answers[k]:(rAns[k]!==undefined?rAns[k]:null);
+    const words=q.sentence.split(' ');
+    return `
+      <div style="font-size:14px;color:var(--c5);font-weight:600;margin-bottom:12px">Click vào từ SAI trong câu:</div>
+      <div style="font-size:18px;font-weight:600;line-height:2.4;margin-bottom:16px">
+        ${words.map((w,i)=>`<span class="mword${selMk===i?' marked':''}" onclick="${pfx==='opt'?'selMistake':'rvSelMistake'}(${i},'${pfx}')" id="${pfx}mw${i}">${w}</span> `).join('')}
+      </div>`;
+  }
+
+  if(tp==='missing_letter'){
+    const sv=sel;
+    const display=q.word.replace('_',`<span class="ml-blank">${sv!==null?q.o[sv]:'_'}</span>`);
+    let imgH=q.img?`<div class="ml-img">${q.img}</div>`:'';
+    return `${imgH}
+      <div class="ml-word">${display}</div>
+      <div class="wgrid2">${q.o.map((o,i)=>
+        `<div class="wcard${sv===i?' sel':''}" onclick="selQ(${i},'${pfx}')" id="${pfx}${i}">
+          <div class="vradio" style="left:10px;top:50%;transform:translateY(-50%)"></div>
+          ${String.fromCharCode(65+i)}. ${o}
+        </div>`).join('')}</div>`;
+  }
+
+  if(tp==='spelling'){
+    const val=pfx==='opt'?(answers[k]||''):(rAns[k]||'');
+    return `<div>
+      <span class="spelling-wrong">${q.wrong}</span>
+      <input class="spelling-input" id="${pfx}spin" type="text" placeholder="Gõ từ đúng..."
+        value="${val}" oninput="selSpell(this,'${pfx}')">
+    </div>`;
+  }
+
+  if(tp==='select_all'){
+    const sv=Array.isArray(sel)?sel:[];
+    return `<div class="sa-wrap">${q.o.map((o,i)=>
+      `<div class="sa-item${sv.includes(i)?' sel':''}" onclick="selSA(${i},'${pfx}')" id="${pfx}sa${i}">
+        <div class="sa-checkbox"></div>
+        ${String.fromCharCode(65+i)}. ${o}
+      </div>`).join('')}</div>`;
+  }
+
+  if(tp==='match'){
+    const conn=ms.conn;
+    const active=ms.active;
+    const leftH=q.left.map((l,i)=>{
+      const paired=conn[i]!==undefined;
+      const colorIdx=Object.keys(conn).indexOf(String(i));
+      const cc=paired?CONN_COLORS[colorIdx%CONN_COLORS.length]:'';
+      const isAct=active&&active.side===0&&active.idx===i;
+      return `<div class="match-item ${cc}${isAct?' active':''}" onclick="selMatch(0,${i},'${pfx}')" id="${pfx}L${i}">
+        ${paired?`<span class="match-badge ${cc}">${colorIdx+1}</span>`:''}
+        ${l}
+      </div>`;
+    }).join('');
+    // Build reverse map: rightIdx → colorClass
+    const rightColorMap={};
+    Object.keys(conn).forEach((li,ci)=>{
+      rightColorMap[conn[li]]=CONN_COLORS[ci%CONN_COLORS.length];
+      rightColorMap[conn[li]+'_num']=ci+1;
+    });
+    const rightH=q.right.map((r,i)=>{
+      const cc=rightColorMap[i]||'';
+      const num=rightColorMap[i+'_num']||'';
+      const isAct=active&&active.side===1&&active.idx===i;
+      return `<div class="match-item ${cc}${isAct?' active':''}" onclick="selMatch(1,${i},'${pfx}')" id="${pfx}R${i}">
+        ${cc?`<span class="match-badge ${cc}">${num}</span>`:''}
+        ${r}
+      </div>`;
+    }).join('');
+    return `<div class="match-note">Click từ bên trái → click hình bên phải để ghép đôi.</div>
+    <div class="match-wrap">
+      <div class="match-col"><div class="match-col-label">Từ</div>${leftH}</div>
+      <div class="match-col"><div class="match-col-label">Hình / Âm</div>${rightH}</div>
+    </div>`;
+  }
+  return '';
+}
+
+// ═══════════════════════════════════════════════════════════
+// SELECTION HANDLERS
+// ═══════════════════════════════════════════════════════════
+function selQ(val,pfx){
+  const k=qkey(pfx); if(pfx==='opt'&&checked[k]) return; if(pfx==='rv'&&rChk[k]) return;
+  setAns(pfx,val);
+  rerenderOpts(pfx);
+}
+function selF2(slot,val,pfx){
+  const k=qkey(pfx); if(pfx==='opt'&&checked[k]) return; if(pfx==='rv'&&rChk[k]) return;
+  const cur=getAns(pfx);
+  const arr=Array.isArray(cur)?[...cur]:[null,null];
+  arr[slot]=val;
+  setAns(pfx,arr);
+  rerenderOpts(pfx);
+}
+function selSA(idx,pfx){
+  const k=qkey(pfx); if(pfx==='opt'&&checked[k]) return; if(pfx==='rv'&&rChk[k]) return;
+  const cur=getAns(pfx);
+  const arr=Array.isArray(cur)?[...cur]:[];
+  const i=arr.indexOf(idx);
+  if(i===-1)arr.push(idx); else arr.splice(i,1);
+  setAns(pfx,arr);
+  rerenderOpts(pfx);
+}
+function selMatch(side,idx,pfx){
+  const k=qkey(pfx); if(pfx==='opt'&&checked[k]) return; if(pfx==='rv'&&rChk[k]) return;
+  if(!matchSt[k]) matchSt[k]={active:null,conn:{}};
+  const ms=matchSt[k];
+  if(side===0){
+    // Toggle: click same → deselect, click different → select
+    if(ms.active&&ms.active.side===0&&ms.active.idx===idx) ms.active=null;
+    else ms.active={side:0,idx};
+  } else {
+    if(ms.active&&ms.active.side===0){
+      const li=ms.active.idx;
+      // If this right item already connected to another left, remove that connection
+      Object.keys(ms.conn).forEach(prevLi=>{
+        if(ms.conn[prevLi]===idx) delete ms.conn[prevLi];
+      });
+      ms.conn[li]=idx;
+      ms.active=null;
+      const q=QS[k];
+      if(Object.keys(ms.conn).length===q.left.length) setAns(pfx,{...ms.conn});
+    }
+  }
+  rerenderOpts(pfx);
+}
+function selMistake(idx,pfx){
+  const k=qkey(pfx);if(pfx==='opt'&&checked[k])return;
+  answers[k]=idx;
+  rerenderOpts(pfx);
+}
+function rvSelMistake(idx,pfx){
+  const k=qkey(pfx);if(rChk[k])return;
+  rAns[k]=idx;
+  rerenderOpts(pfx);
+}
+function selSpell(el,pfx){
+  const k=qkey(pfx);
+  const val=el.value.trim().toLowerCase();
+  if(pfx==='opt') answers[k]=val; else rAns[k]=val;
+}
+function addLetter(letter,tileIdx,pfx){
+  const k=qkey(pfx); if(pfx==='opt'&&checked[k]) return; if(pfx==='rv'&&rChk[k]) return;
+  if(!reorderSt[k]) reorderSt[k]={chosen:[],usedT:[]};
+  const rs=reorderSt[k];
+  if(rs.usedT.includes(tileIdx)) return;
+  rs.usedT.push(tileIdx); rs.chosen.push(letter);
+  const q=QS[k];
+  const total=q.tp==='reorder'?q.scrambled.split(' ').length:q.words.length;
+  if(rs.chosen.length===total) setAns(pfx,rs.chosen.join(q.tp==='reorder'?'':' '));
+  rerenderOpts(pfx);
+}
+function rmLetter(idx,pfx){
+  const k=qkey(pfx); if(pfx==='opt'&&checked[k]) return; if(pfx==='rv'&&rChk[k]) return;
+  if(!reorderSt[k]) return;
+  const rs=reorderSt[k];
+  rs.usedT.splice(idx,1); rs.chosen.splice(idx,1);
+  setAns(pfx,null);
+  rerenderOpts(pfx);
+}
+function clearLetters(pfx){
+  const k=qkey(pfx);
+  reorderSt[k]={chosen:[],usedT:[]};
+  setAns(pfx,null);
+  rerenderOpts(pfx);
+}
+function rerenderOpts(pfx){
+  const q=pfx==='opt'?QS[curQ]:QS[wrongIds[ri]];
+  if(!q) return;
+  document.getElementById(pfx==='opt'?'optsarea':'rvoptsarea').innerHTML=buildOpts(q,pfx);
+}
+
+// ═══════════════════════════════════════════════════════════
+// START EXAM
+// ═══════════════════════════════════════════════════════════
+function startExam(){
+  show('se'); t0=Date.now(); renderQ();
+  tiv=setInterval(()=>{
+    tsec--;
+    const m=Math.floor(tsec/60),s=tsec%60;
+    const el=document.getElementById('timer');
+    el.textContent=`${m}:${s.toString().padStart(2,'0')}`;
+    el.className='etimer'+(tsec<=60?' danger':tsec<=300?' warn':'');
+    if(tsec<=0){clearInterval(tiv);submitExam();}
+  },1000);
+}
+
+function renderQ(){
+  const q=QS[curQ];
+  document.getElementById('qbadge').textContent=`Câu hỏi: ${curQ+1}/30`;
+  document.getElementById('eprog').style.width=((curQ+1)/30*100)+'%';
+  // Listen button
+  const listenH=q.listen?buildListenHtml(q.listen,'opt'):'';
+  // For fill/fill2/reorder types: instrcard shows only instruction (sentence rendered by buildOpts)
+  const inCard=['fill','fill2','reorder','reorder_words','missing_letter','spelling','mistake'];
+  const instrText=inCard.includes(q.tp)?(q.instr||q.q):q.q;
+  document.getElementById('instrcard').innerHTML=
+    `<span class="instrtext" id="instrtext">${instrText}</span>${listenH}`;
+  // Options
+  document.getElementById('optsarea').innerHTML=buildOpts(q,'opt');
+  // Feedback
+  document.getElementById('optsarea').innerHTML=buildOpts(q,'opt');
+  // Feedback
+  const fb=document.getElementById('fb');fb.className='fb';fb.innerHTML='';
+  if(checked[curQ]) revealAnswer(q,'opt',answers[curQ],'fb');
+  document.getElementById('btraloi').style.display=checked[curQ]?'none':'flex';
+  document.getElementById('bnextq').style.display=checked[curQ]&&curQ<29?'block':'none';
+}
+
+// ═══════════════════════════════════════════════════════════
+// TRẢ LỜI
+// ═══════════════════════════════════════════════════════════
+function doTraLoi(){
+  const q=QS[curQ],ans=answers[curQ];
+  // Validate
+  if(q.tp==='reorder'||q.tp==='reorder_words'){
+    const items=q.tp==='reorder'?q.scrambled.split(' '):q.words;
+    const rs=reorderSt[curQ];
+    if(!rs||rs.chosen.length<items.length){alert('Hãy xếp đủ tất cả!');return;}
+  } else if(q.tp==='spelling'){
+    if(!ans||!ans.trim()){alert('Hãy gõ câu trả lời!');return;}
+  } else if(q.tp==='fill2'){
+    if(!Array.isArray(ans)||ans[0]===null||ans[0]===undefined||ans[1]===null||ans[1]===undefined){alert('Hãy điền cả 2 ô trống!');return;}
+  } else if(q.tp==='match'){
+    const ms=matchSt[curQ];
+    if(!ms||Object.keys(ms.conn).length<q.left.length){alert('Hãy ghép tất cả các cặp!');return;}
+  } else if(q.tp==='select_all'){
+    if(!Array.isArray(ans)||ans.length===0){alert('Hãy chọn ít nhất một đáp án!');return;}
+  } else if(q.tp==='mistake'){
+    if(ans===null||ans===undefined){alert('Hãy click vào từ sai trong câu!');return;}
+  } else if(ans===null||ans===undefined){
+    alert('Hãy chọn đáp án!');return;
+  }
+  checked[curQ]=true;
+  revealAnswer(q,'opt',answers[curQ],'fb');
+  document.getElementById('btraloi').style.display='none';
+  if(curQ<29) document.getElementById('bnextq').style.display='block';
+  else setTimeout(()=>submitExam(),1300);
+}
+function nextQ(){if(curQ<29){curQ++;renderQ();}}
+
+// ═══════════════════════════════════════════════════════════
+// REVEAL ANSWER
+// ═══════════════════════════════════════════════════════════
+function revealAnswer(q,pfx,userAns,fbId){
+  const tp=q.tp;
+  const ok=isCorrect(q,pfx==='opt'?curQ:wrongIds[ri]);
+  // Highlight cards
+  if(tp==='listen4'||tp==='sound4'||tp==='missing_letter'){
+    for(let i=0;i<q.o.length;i++){
+      const el=document.getElementById(pfx+i);if(!el) continue;
+      el.classList.remove('sel','ok','ng');
+      if(i===q.c) el.classList.add('ok');
+      else if(i===userAns&&!ok) el.classList.add('ng');
+    }
+  }
+  if(tp==='pic'){
+    for(let i=0;i<q.o.length;i++){
+      const el=document.getElementById(pfx+i);if(!el) continue;
+      el.classList.remove('sel','ok','ng');
+      if(i===q.c) el.classList.add('ok');
+      else if(i===userAns&&!ok) el.classList.add('ng');
+      if(!el.querySelector('.reveal-word')){
+        const lbl=document.createElement('div');
+        lbl.className='reveal-word';lbl.textContent=q.o[i].w;
+        const em=el.querySelector('.vemoji');
+        if(em) el.insertBefore(lbl,em);
+      }
+    }
+  }
+  if(tp==='tf'){
+    const eTf=document.getElementById(pfx+'tf-T');
+    const eFf=document.getElementById(pfx+'tf-F');
+    if(eTf){
+      eTf.classList.remove('sel','ok','ng');
+      if(q.c==='True') eTf.classList.add('ok');
+      else if(userAns==='True') eTf.classList.add('ng');
+    }
+    if(eFf){
+      eFf.classList.remove('sel','ok','ng');
+      if(q.c==='False') eFf.classList.add('ok');
+      else if(userAns==='False') eFf.classList.add('ng');
+    }
+  }
+  if(tp==='fill'){
+    for(let i=0;i<q.o.length;i++){
+      const el=document.getElementById(pfx+i);if(!el) continue;
+      el.classList.remove('sel','ok','ng');
+      if(i===q.c) el.classList.add('ok');
+      else if(i===userAns&&!ok) el.classList.add('ng');
+    }
+  }
+  if(tp==='fill2'){
+    const ca=Array.isArray(userAns)?userAns:[null,null];
+    q.sentences.forEach((_,slot)=>{
+      q.o[slot].forEach((_,i)=>{
+        const el=document.getElementById(`${pfx}s${slot}i${i}`);if(!el) return;
+        el.classList.remove('sel','ok','ng');
+        if(i===q.c[slot]) el.classList.add('ok');
+        else if(i===ca[slot]&&ca[slot]!==q.c[slot]) el.classList.add('ng');
+      });
+    });
+  }
+  if(tp==='reorder'||tp==='reorder_words'){
+    const box=document.getElementById(pfx+'ansbox');
+    if(box){box.classList.remove('ok','ng');box.classList.add(ok?'ok':'ng');}
+    if(!ok){
+      const rv=document.getElementById(pfx+'rev-correct');
+      if(rv){rv.style.display='block';rv.textContent='Đáp án đúng: '+q.c;}
+    }
+  }
+  if(tp==='spelling'){
+    const inp=document.getElementById(pfx+'spin');
+    if(inp){inp.classList.remove('ok','ng');inp.classList.add(ok?'ok':'ng');inp.readOnly=true;}
+  }
+  if(tp==='mistake'){
+    const words=q.sentence.split(' ');
+    const ci=words.findIndex(w=>w.replace(/[.,!?]/g,'')===q.wrongWord||w===q.wrongWord);
+    words.forEach((_,i)=>{
+      const el=document.getElementById(pfx+'mw'+i);if(!el)return;
+      el.classList.remove('marked','ok','ng');
+      if(i===ci) el.classList.add('ok');
+      else if(i===userAns&&!ok) el.classList.add('ng');
+    });
+  }
+  if(tp==='select_all'){
+    const sel=Array.isArray(userAns)?userAns:[];
+    q.o.forEach((_,i)=>{
+      const el=document.getElementById(pfx+'sa'+i);if(!el) return;
+      el.classList.remove('sel','ok','ng','missed');
+      const inSel=sel.includes(i), inC=q.c.includes(i);
+      if(inSel&&inC) el.classList.add('ok');
+      else if(inSel&&!inC) el.classList.add('ng');
+      else if(!inSel&&inC) el.classList.add('missed');
+    });
+  }
+  if(tp==='match'){
+    const k=pfx==='opt'?curQ:wrongIds[ri];
+    const ms=matchSt[k]||{conn:{}};
+    q.left.forEach((_,li)=>{
+      const el=document.getElementById(pfx+'L'+li);if(!el) return;
+      el.classList.remove('conn-0','conn-1','conn-2','ok','ng','active');
+      const userR=ms.conn[li];const correctR=q.pairs[li];
+      if(userR===correctR) el.classList.add('ok');
+      else if(userR!==undefined) el.classList.add('ng');
+    });
+    q.right.forEach((_,ri2)=>{
+      const el=document.getElementById(pfx+'R'+ri2);if(!el) return;
+      el.classList.remove('conn-0','conn-1','conn-2','ok','ng','active');
+      const correctL=Object.keys(q.pairs).find(li=>q.pairs[li]===ri2);
+      const userL=Object.keys(ms.conn).find(li=>ms.conn[li]===ri2);
+      if(userL!==undefined&&parseInt(userL)===parseInt(correctL)) el.classList.add('ok');
+      else if(userL!==undefined) el.classList.add('ng');
+      else if(correctL!==undefined) el.classList.add('missed');
+    });
+  }
+  const fb=document.getElementById(fbId);
+  fb.className='fb show '+(ok?'ok':'ng');
+  fb.innerHTML=ok?`✅ Chính xác! ${q.ex}`:`❌ Sai rồi. ${q.ex}`;
+}
+
+// ═══════════════════════════════════════════════════════════
+// IS CORRECT
+// ═══════════════════════════════════════════════════════════
+function isCorrect(q,i){
+  const ans=answers[i];
+  const tp=q.tp;
+  if(tp==='reorder'){return (ans||'').toLowerCase().trim()===q.c.toLowerCase();}
+  if(tp==='reorder_words'){return (ans||'').trim()===q.c.trim();}
+  if(tp==='spelling'){return (ans||'').toLowerCase().trim()===q.c.toLowerCase();}
+  if(tp==='mistake'){const words=q.sentence.split(' ');const ci=words.findIndex(w=>w.replace(/[.,!?]/g,'')===q.wrongWord||w===q.wrongWord);return ans===ci;}
+  if(tp==='tf'){return ans===q.c;}
+  if(tp==='fill2'){
+    const a=Array.isArray(ans)?ans:[null,null];
+    return a[0]===q.c[0]&&a[1]===q.c[1];
+  }
+  if(tp==='select_all'){
+    const a=Array.isArray(ans)?ans:[];
+    return q.c.length===a.length&&q.c.every(x=>a.includes(x));
+  }
+  if(tp==='match'){
+    const ms=matchSt[i]||{conn:{}};
+    return Object.keys(q.pairs).every(li=>ms.conn[li]===q.pairs[li])
+      &&Object.keys(ms.conn).length===Object.keys(q.pairs).length;
+  }
+  return ans===q.c;
+}
+
+// ═══════════════════════════════════════════════════════════
+// SUBMIT
+// ═══════════════════════════════════════════════════════════
+function submitExam(){
+  clearInterval(tiv);
+  const dur=Math.round((Date.now()-t0)/1000);
+  wrongIds=[];
+  const partMap={};
+  QS.forEach((q,i)=>{
+    const ok=isCorrect(q,i);
+    if(!ok) wrongIds.push(i);
+    const p=q.part;
+    if(!partMap[p]) partMap[p]={t:0,c:0};
+    partMap[p].t++;if(ok)partMap[p].c++;
+  });
+  const corr=30-wrongIds.length,sc=Math.round(corr/30*100);
+  const m=Math.floor(dur/60),s=dur%60;
+  const rank=[[90,'Top 5%'],[80,'Top 15%'],[70,'Top 30%'],[60,'Top 45%'],[0,'Top 65%']].find(r=>sc>=r[0])[1];
+  document.getElementById('rscore').textContent=sc;
+  document.getElementById('rtime').textContent=`Thời gian: ${m}:${s.toString().padStart(2,'0')} · 30 câu`;
+  document.getElementById('rcorr').textContent=corr;
+  document.getElementById('rwrong').textContent=30-corr;
+  document.getElementById('rrank').textContent=rank;
+  const colors=['#16a34a','#d97706','#dc2626','#2563eb','#7c3aed','#0891b2','#be185d','#ea580c','#0f766e'];
+  let barsH='',ci=0;
+  Object.entries(partMap).forEach(([p,v])=>{
+    const c=colors[ci++%colors.length];
+    barsH+=`<div class="darow">
+      <div class="dalbl">${p}</div>
+      <div class="dawrap"><div class="dabar" id="bar${ci}" style="background:${c}"></div></div>
+      <div class="dascore" style="color:${c}">${v.c}/${v.t}</div>
+    </div>`;
+  });
+  document.getElementById('part-bars').innerHTML=barsH;
+  setTimeout(()=>{
+    let ci2=1;
+    Object.values(partMap).forEach(v=>{
+      const b=document.getElementById('bar'+ci2++);
+      if(b) b.style.width=(v.c/v.t*100)+'%';
+    });
+  },400);
+  const weak=Object.entries(partMap).filter(([p,v])=>v.c/v.t<0.6).map(([p])=>p);
+  document.getElementById('sugbox').innerHTML=wrongIds.length===0?
+    'Xuất sắc! Con làm đúng tất cả 30 câu! 🏆':
+    weak.length?`Con cần luyện thêm: <b>${weak.join(', ')}</b>. Đã có ${wrongIds.length} câu sai để ôn lại.`:
+    `Con làm đúng ${corr}/30. Ôn lại ${wrongIds.length} câu sai để củng cố!`;
+  const bdr=document.getElementById('bdorev');
+  if(wrongIds.length===0){bdr.textContent='Không có câu sai! 🎉';bdr.disabled=true;bdr.style.opacity='.5';}
+  else bdr.textContent=`Ôn lại ${wrongIds.length} câu sai →`;
+  show('sr');
+}
+
+// ═══════════════════════════════════════════════════════════
+// REVIEW
+// ═══════════════════════════════════════════════════════════
+function startReview(){
+  ri=0;rAns={};rChk={};rFixed={};
+  show('sv');buildRevDots();renderRevQ();
+}
+function buildRevDots(){
+  const row=document.getElementById('rdots');row.innerHTML='';
+  wrongIds.forEach((qi,i)=>{
+    const d=document.createElement('div');
+    d.className='rd'+(i===ri?' cur':rFixed[qi]?' fixed':rChk[qi]?' stillw':'');
+    d.id=`rd${i}`;d.textContent=QS[qi].id;
+    d.onclick=()=>{ri=i;buildRevDots();renderRevQ();};
+    row.appendChild(d);
+  });
+  const f=Object.keys(rFixed).length,tot=wrongIds.length;
+  document.getElementById('rvil').textContent=`Đã sửa ${f} / ${tot} câu`;
+  document.getElementById('rvir').textContent=`Còn ${tot-f} câu`;
+  document.getElementById('rvctr').textContent=`${ri+1} / ${tot}`;
+  document.getElementById('rvprog').style.width=((ri+1)/tot*100)+'%';
+}
+function renderRevQ(){
+  const qi=wrongIds[ri],q=QS[qi];
+  const listenH=q.listen?buildListenHtml(q.listen,'rv'):'';
+  const inCard=['fill','fill2','reorder','reorder_words','missing_letter','spelling','mistake'];
+  const instrText=inCard.includes(q.tp)?(q.instr||q.q):q.q;
+  document.getElementById('rvinstr').innerHTML=
+    `<span class="instrtext" id="rvinstrtxt">${instrText}</span>${listenH}`;
+  // Prev answer
+  const orig=answers[qi];
+  let origTxt='chưa trả lời';
+  if(q.tp==='spelling') origTxt=orig||'(chưa gõ)';
+  else if(q.tp==='tf') origTxt=orig||'(chưa chọn)';
+  else if(q.tp==='fill2') origTxt=Array.isArray(orig)?orig.map((v,s)=>v!==null?q.o[s][v]:'?').join(' / '):'(chưa chọn)';
+  else if(q.tp==='select_all') origTxt=Array.isArray(orig)&&orig.length?orig.map(i=>q.o[i]).join(', '):'(chưa chọn)';
+  else if(q.tp==='match'){const ms=matchSt[qi]||{conn:{}};origTxt=Object.keys(ms.conn).map(li=>`${q.left[li]}→${q.right[ms.conn[li]]}`).join(', ')||'(chưa ghép)';}
+  else if(q.tp==='reorder'||q.tp==='reorder_words') origTxt=orig||'(chưa xếp)';
+  else if(orig!==null&&orig!==undefined&&q.o) origTxt=q.tp==='pic'?q.o[orig].w:q.o[orig];
+  document.getElementById('prevtxt').textContent=`Lần trước con đã trả lời: "${origTxt}" – hãy thử lại!`;
+  // Clone matchSt for review if needed
+  if(q.tp==='match'&&!matchSt[qi+'_rv']){
+    matchSt[qi+'_rv']={active:null,conn:{}};
+  }
+  document.getElementById('rvoptsarea').innerHTML=buildOpts(q,'rv');
+  const fb=document.getElementById('rvfb');fb.className='fb';fb.innerHTML='';
+  if(rChk[qi]) revealRevAnswer(q,qi);
+}
+function revealRevAnswer(q,qi){
+  // Temporarily swap answers for review
+  const origAns=answers[qi];
+  answers[qi]=rAns[qi]!==undefined?rAns[qi]:null;
+  if(q.tp==='match'){
+    const tmp=matchSt[qi];
+    matchSt[qi]=matchSt[qi+'_rv']||{active:null,conn:{}};
+    revealAnswer(q,'rv',rAns[qi],'rvfb');
+    matchSt[qi]=tmp;
+  } else {
+    revealAnswer(q,'rv',rAns[qi],'rvfb');
+  }
+  answers[qi]=origAns;
+}
+function isRevCorrect(q,qi){
+  const ans=rAns[qi];
+  const tp=q.tp;
+  if(tp==='reorder'){return (ans||'').toLowerCase().trim()===q.c.toLowerCase();}
+  if(tp==='reorder_words'){return (ans||'').trim()===q.c.trim();}
+  if(tp==='spelling'){return (ans||'').toLowerCase().trim()===q.c.toLowerCase();}
+  if(tp==='tf'){return ans===q.c;}
+  if(tp==='fill2'){const a=Array.isArray(ans)?ans:[null,null];return a[0]===q.c[0]&&a[1]===q.c[1];}
+  if(tp==='select_all'){const a=Array.isArray(ans)?ans:[];return q.c.length===a.length&&q.c.every(x=>a.includes(x));}
+  if(tp==='match'){
+    const ms=matchSt[qi+'_rv']||{conn:{}};
+    return Object.keys(q.pairs).every(li=>ms.conn[li]===q.pairs[li])
+      &&Object.keys(ms.conn).length===Object.keys(q.pairs).length;
+  }
+  return ans===q.c;
+}
+function showHint(){
+  const qi=wrongIds[ri],q=QS[qi];
+  let hint='Hãy thử lại cẩn thận hơn!';
+  if(q.tp==='reorder'||q.tp==='reorder_words') hint=`Câu trả lời đúng bắt đầu bằng "<b>${q.c[0].toUpperCase()}</b>".`;
+  else if(q.tp==='spelling') hint=`Từ đúng bắt đầu bằng "<b>${q.c[0].toUpperCase()}</b>" và có ${q.c.length} chữ cái.`;
+  else if(q.tp==='match') hint=`Cần ghép ${q.left.length} cặp từ với nghĩa/âm tương ứng.`;
+  else if(q.tp==='select_all') hint=`Có <b>${q.c.length}</b> đáp án đúng.`;
+  else if(q.tp==='fill2') hint=`Câu 1 bắt đầu bằng "${q.o[0][q.c[0]][0].toUpperCase()}...", câu 2 bắt đầu bằng "${q.o[1][q.c[1]][0].toUpperCase()}...".`;
+  else if(q.o&&typeof q.c==='number') hint=`Đáp án bắt đầu bằng "<b>${(q.tp==='pic'?q.o[q.c].w:q.o[q.c])[0].toUpperCase()}</b>".`;
+  else if(q.c==='True'||q.c==='False') hint=`Đáp án là <b>${q.c}</b>.`;
+  const fb=document.getElementById('rvfb');
+  fb.className='fb show ng';
+  fb.innerHTML=`💡 <b>Gợi ý:</b> ${hint}`;
+}
+function checkReview(){
+  const qi=wrongIds[ri],q=QS[qi];
+  const ans=rAns[qi];
+  if(q.tp==='reorder'||q.tp==='reorder_words'){
+    const items=q.tp==='reorder'?q.scrambled.split(' '):q.words;
+    const rs=reorderSt[qi];
+    if(!rs||rs.chosen.length<items.length){alert('Hãy xếp đủ tất cả!');return;}
+  } else if(q.tp==='spelling'){
+    if(!ans||!ans.trim()){alert('Hãy gõ câu trả lời!');return;}
+  } else if(q.tp==='fill2'){
+    if(!Array.isArray(ans)||ans[0]===null||ans[0]===undefined||ans[1]===null||ans[1]===undefined){alert('Hãy điền cả 2 ô trống!');return;}
+  } else if(q.tp==='match'){
+    const ms=matchSt[qi+'_rv']||{conn:{}};
+    if(Object.keys(ms.conn).length<q.left.length){alert('Hãy ghép tất cả các cặp!');return;}
+  } else if(q.tp==='select_all'){
+    if(!Array.isArray(ans)||ans.length===0){alert('Hãy chọn ít nhất một đáp án!');return;}
+  } else if(ans===null||ans===undefined){
+    alert('Hãy chọn đáp án!');return;
+  }
+  if(rChk[qi]) return;
+  rChk[qi]=true;
+  if(isRevCorrect(q,qi)) rFixed[qi]=true;
+  revealRevAnswer(q,qi);
+  buildRevDots();
+}
+function nextReview(){
+  const qi=wrongIds[ri];
+  if(!rChk[qi]){checkReview();return;}
+  if(ri<wrongIds.length-1){ri++;buildRevDots();renderRevQ();}
+  else finishReview();
+}
+function finishReview(){
+  const f=Object.keys(rFixed).length;
+  const sw=wrongIds.filter(qi=>!rFixed[qi]);
+  const before=Math.round((30-wrongIds.length)/30*100);
+  const after=Math.round((30-wrongIds.length+f)/30*100);
+  const icon=f===wrongIds.length?'🏆':f>=wrongIds.length*.7?'⭐':'📚';
+  const msg=f===wrongIds.length?'Con đã sửa đúng tất cả câu sai! Xuất sắc!':
+    f>=wrongIds.length*.7?`Đã sửa ${f}/${wrongIds.length} câu.`:
+    `Đã sửa ${f}/${wrongIds.length} câu. Cần ôn thêm!`;
+  let swh='';
+  if(sw.length){
+    swh=`<div class="swlist"><div class="swtitle">⚠️ ${sw.length} câu chưa nắm:</div>`;
+    sw.forEach(qi=>{
+      const q=QS[qi];
+      let a=q.c;
+      if(q.tp==='fill2') a=q.c.map((ci,s)=>q.o[s][ci]).join(' / ');
+      else if(q.tp==='select_all') a=q.c.map(i=>q.o[i]).join(', ');
+      else if(q.tp==='match') a=Object.keys(q.pairs).map(li=>`${q.left[li]}→${q.right[q.pairs[li]]}`).join(', ');
+      else if(typeof q.c==='number'&&q.o) a=q.tp==='pic'?q.o[q.c].w:q.o[q.c];
+      swh+=`<div class="switem">Câu ${q.id}: Đáp án → <b>${a}</b></div>`;
+    });
+    swh+='</div>';
+  }
+  document.getElementById('fcard').innerHTML=`
+    <div class="ficon">${icon}</div>
+    <div class="ftitle">Kết quả ôn tập</div>
+    <div class="fsub">${msg}</div>
+    <div class="comprow">
+      <div class="crb"><div class="crlbl">Bài thi gốc</div><div class="crs">${before}/100</div></div>
+      <div class="cra"><div class="crlbl">Sau khi ôn</div><div class="crs">${after}/100</div></div>
+    </div>
+    ${swh}
+    <div class="fbtns">
+      ${sw.length?`<button class="brevw" onclick="restartRevWrong()">Ôn lại ${sw.length} câu chưa nắm</button>`:''}
+      <button class="bnew" onclick="restartExam()">Làm lại từ đầu</button>
+      <button class="mcancel2" onclick="backResult()">Xem kết quả</button>
+    </div>`;
+  show('sf');
+}
+function restartRevWrong(){
+  wrongIds=wrongIds.filter(qi=>!rFixed[qi]);
+  ri=0;rAns={};rChk={};rFixed={};
+  show('sv');buildRevDots();renderRevQ();
+}
+function backResult(){show('sr');}
+function restartExam(){
+  curQ=0;answers=new Array(30).fill(null);checked=new Array(30).fill(false);
+  tsec=25*60;wrongIds=[];reorderSt={};matchSt={};
+  show('si');
+}
+
+// Review: override selMatch/selSA/addLetter/rmLetter/clearLetters for rv prefix
+// These are already handled via pfx parameter in all functions
+// But for match in review, we need to track matchSt with '_rv' suffix
+const _origSelMatch=selMatch;
+</script>
+</body>
+</html>
